@@ -4,7 +4,7 @@ Public, standalone usage documentation for Telechips Europe's web tools.
 
 - Guide directory: https://tceu.github.io/
 - EU NDA STATUS guide: https://tceu.github.io/nda/
-- Demo application: https://tceu-nda.pages.dev/
+- Demo application: https://tceu-nda-migration-check.pages.dev/
 
 This repository contains public help content and a synthetic-data screenshot only. It does not contain application source, credentials, actual agreements or customer data. App repositories remain private.
 
