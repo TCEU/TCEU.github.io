@@ -46,9 +46,10 @@
           <h3 id="program-sources">캡처·Excel 자료 등록과 연도별 물량 조회</h3>
           <p>아래 예시는 가상 OEM <b>Demo Motors</b>의 과제 <b>Demo Lumen</b>입니다. 이미지는 과제 전체 물량, Excel은 사양별 물량을 담고 있습니다. 실습할 때는 두 파일 중 하나를 선택하세요.</p>
           <ol>
-            <li><b>파일 선택.</b> 콘솔 상단의 <b>Program sources</b>를 열고 <b>Screenshot or volume worksheet</b>에서 PNG·JPEG 또는 XLSX 파일 하나를 고릅니다. 파일당 최대 4 MiB입니다. 이미지에서는 영문 항목과 연도 행·수량 행 한 쌍이 잘 보이도록 표 하나만 잘라주세요. Excel에서는 <b>Description</b>, <b>Variant SOP</b>, 연도 열을 사용하며 시트명이 기본 과제명이 됩니다.</li>
-            <li><b>인식 결과 확인.</b> <b>Read and review</b>를 누른 뒤 <b>Review program source</b>에서 OEM, Program, 생산·R&amp;D 거점, 연도와 수량을 원본과 대조하고 잘못 읽은 값을 고칩니다. 예시 Excel에는 OEM 열이 없으므로 <b>OEM as printed</b>에 <b>Demo Motors</b>를 입력합니다. 수량을 고칠 때는 <b>13800</b>처럼 쉼표 없이 원수치(×1)를 쓰고, 물리 단위가 불명확하면 <b>Confirmed quantity unit</b>을 비워 둡니다.</li>
-            <li><b>조회 범위 선택 후 저장.</b> <b>Existing project</b>에서 이 자료를 볼 팀원에게 허용된 과제를 고릅니다. 실습 파일은 실습용 과제에 연결하세요. OEM 전체 공유가 필요할 때만 <b>Entire OEM</b>을 대신 선택합니다. <b>Confirm and save</b>를 누르면 저장됩니다. 관리자가 두 범위를 모두 비우면 관리자 검토함에 보관됩니다.</li>
+            <li><b>Upload</b>에서 PNG·JPEG 또는 XLSX 파일 하나(최대 4 MiB)를 끌어놓거나 선택합니다. <b>Review program source</b>에서 인식된 과제명·연도·수량을 원본과 대조합니다.</li>
+            <li><b>Save to project</b>에서 기존 과제를 선택합니다. 새 OEM과 과제가 필요하면 <b>tceu</b>로 <b>＋ New OEM and project…</b>를 선택하고 <b>OEM name</b>과 <b>Program</b>을 확인한 뒤 동의란을 체크하세요. 이미 담당하는 OEM과 이름이 같으면 기존 OEM을 사용합니다. 새 OEM을 만들더라도 전체 OEM 권한이 아니라 새 과제 권한만 부여됩니다.</li>
+            <li><b>Tier 1 (optional)</b>에는 업체명을 입력해 목록에서 선택하거나 새 이름을 적으세요. 아직 모르면 비워 두어도 됩니다. 기존 이름은 재사용하고 선택한 업체는 이 자료에 연결됩니다.</li>
+            <li><b>Confirm and save</b>를 눌러야 저장됩니다. 그 전에는 OEM·과제·Tier 1·자료가 하나도 생성되지 않습니다. 저장하지 않으려면 <b>Cancel</b>을 누르세요.</li>
             <li><b>연도별 물량 조회.</b> <b>Program sources</b>로 돌아가 연결한 OEM 아래의 과제명을 클릭합니다. 예시를 같은 이름의 실습 과제에 연결했다면 <b>Demo Motors → Demo Lumen</b>입니다. 물량표 참고 연도가 적용된 화면에서 <b>SOP year</b>는 첫 연도, <b>EoL year</b>는 마지막 연도입니다. <b>Annual quantities</b>에서 연도별 수량을 확인하세요. Excel 자료는 사양별 SOP와 수량이 각 행에 표시됩니다. 이 원자료는 대시보드 수요·발주 KPI에 자동 합산되지 않습니다.</li>
           </ol>
           <details id="ocr-auto-entry">
